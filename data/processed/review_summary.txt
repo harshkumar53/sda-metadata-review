@@ -1,0 +1,18 @@
+SDA Metadata Quality Review
+========================================
+
+Total submissions: 25
+Passed checks: 14
+Failed checks: 11
+
+Most Common Issues:
+- Data owner missing: 4
+- Description inadequate: 2
+- Invalid record_count: 2
+- DPDP classification mismatch: 2
+- Invalid classification: 2
+- Invalid last_updated date: 1
+- Invalid submitted_on date: 1
+
+Potentially Mis-Approved: 0
+Potentially Ready To Approve: 0

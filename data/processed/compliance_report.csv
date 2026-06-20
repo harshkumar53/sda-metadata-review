@@ -1,0 +1,21 @@
+department,datasets_submitted,approved,pending,approval_rate_percent,follow_up_sent_for_all_pending,pending_no_response_7plus_days
+Revenue Department,1,0,0,0.0,Yes,No
+Basic Education Department,2,0,0,0.0,Yes,No
+Health Department,2,0,0,0.0,Yes,No
+Urban Development Department,2,0,0,0.0,Yes,No
+Finance Department,1,0,0,0.0,Yes,No
+Energy Department,1,0,0,0.0,Yes,No
+Social Welfare Department,1,0,0,0.0,Yes,No
+Home Department,1,0,0,0.0,Yes,No
+Transport Department,2,0,0,0.0,Yes,No
+Jal Shakti Department,1,0,0,0.0,Yes,No
+Women & Child Development,1,0,0,0.0,Yes,No
+Rural Development,1,0,0,0.0,Yes,No
+Food & Civil Supplies,1,0,0,0.0,Yes,No
+Environment Department,1,0,0,0.0,Yes,No
+Stamp & Registration Dept.,1,0,0,0.0,Yes,No
+Irrigation Department,1,0,0,0.0,Yes,No
+Labour Department,1,0,0,0.0,Yes,No
+Higher Education,1,0,0,0.0,Yes,No
+Panchayati Raj Department,1,0,0,0.0,Yes,No
+Agriculture Department,2,1,0,50.0,Yes,No

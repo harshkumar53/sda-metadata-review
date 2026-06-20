@@ -1,0 +1,155 @@
+requirements.txt
+
+pandas>=2.2.0
+numpy>=1.26.0
+streamlit>=1.45.0
+plotly>=5.24.0
+openpyxl>=3.1.0
+
+Explanation of Each Requirement
+
+1. pandas
+pandas>=2.2.0
+Purpose
+
+Used for:
+
+Reading CSV files
+Data cleaning
+Data validation
+Data aggregation
+Compliance analysis
+Creating output CSV files
+Where Used
+import pandas as pd
+
+metadata = pd.read_csv("metadata_submissions.csv")
+tracker = pd.read_csv("compliance_tracker.csv")
+Why Required
+
+Your entire analysis workflow depends on DataFrames and CSV processing.
+
+2. numpy
+numpy>=1.26.0
+Purpose
+
+Provides:
+
+Numerical operations
+Missing value handling (np.nan)
+Fast array calculations
+Where Used
+import numpy as np
+
+Examples:
+
+np.nan
+np.where()
+Why Required
+
+Pandas internally relies heavily on NumPy, and it is commonly used for analytical calculations.
+
+3. streamlit
+streamlit>=1.45.0
+Purpose
+
+Builds the interactive dashboard.
+
+Where Used
+import streamlit as st
+
+Examples:
+
+st.title()
+st.metric()
+st.dataframe()
+st.plotly_chart()
+Why Required
+
+Provides:
+
+Dashboard UI
+Filters
+KPI cards
+Interactive tables
+Easy deployment to Streamlit Community Cloud
+4. plotly
+plotly>=5.24.0
+Purpose
+
+Creates interactive visualizations.
+
+Where Used
+import plotly.express as px
+
+Examples:
+
+px.bar()
+px.pie()
+px.line()
+Why Required
+
+Used for:
+
+Department approval charts
+Issue breakdown charts
+Interactive dashboard visualizations
+
+Advantages:
+
+Zooming
+Hover tooltips
+Exporting charts
+5. openpyxl
+openpyxl>=3.1.0
+Purpose
+
+Excel file support.
+
+Where Used
+
+Pandas automatically uses OpenPyXL when:
+
+pd.read_excel()
+df.to_excel()
+Why Required
+
+Even if the current assignment uses CSV files, many organizations later provide:
+
+XLSX metadata submissions
+Excel compliance trackers
+Excel exports
+
+Including OpenPyXL makes the project more production-ready.
+
+Optional Packages (Not Required)
+
+If you want to enhance the project later:
+
+matplotlib>=3.9.0
+seaborn>=0.13.0
+
+Used for:
+
+Additional charts
+Statistical visualizations
+
+However, your current Streamlit + Plotly dashboard does not require them.
+
+Final Recommended requirements.txt
+pandas>=2.2.0
+numpy>=1.26.0
+streamlit>=1.45.0
+plotly>=5.24.0
+openpyxl>=3.1.0
+
+Install everything with:
+
+pip install -r requirements.txt
+
+This is sufficient for:
+
+quality_review.py
+compliance_analysis.py
+dashboard.py
+Streamlit deployment on Streamlit Community Cloud.

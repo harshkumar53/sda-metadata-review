@@ -1,0 +1,8 @@
+submission_id,department,dataset_title,data_classification,classification_valid,steward_assigned
+META-005,Health Department,Patient Admission Records District Hospitals,Public,False,False
+META-007,Agriculture Department,Farmer Registration PM-KISAN,,False,False
+META-009,Urban Development Department,Building Permit Applications,Restricted,True,False
+META-012,Social Welfare Department,Pension Scheme Beneficiaries,Restricted,True,False
+META-015,Women & Child Development,Anganwadi Beneficiary Data,Public,False,False
+META-018,Transport Department,Driving Licence Records SARATHI,Restricted,True,False
+META-020,Food & Civil Supplies,PDS Beneficiary Records,,False,False
